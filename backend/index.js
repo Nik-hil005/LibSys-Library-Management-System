@@ -12,7 +12,7 @@ const home = require("./routes/home.js")
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://library-management-app-karan.vercel.app",
+  "https://libsyst.netlify.app/",
 ];
 
 app.use(express.json()); // Parse JSON
