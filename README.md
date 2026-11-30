@@ -5,6 +5,16 @@
 
 A complete, role-based full-stack **Library Management System** built with **MongoDB**, **Express.js**, **React.js**, and **Node.js**. The application digitizes book catalog management, genre organization, student borrowing/return workflows, fine calculation, and role-based administration across **Admin**, **Librarian**, and **Student (`user`)** actors.
 
+## 🌐 Live Deployment
+
+- **Frontend (Netlify):** https://libsyst.netlify.app/
+- **Backend API (Render):** https://libsys-library-management-system.onrender.com/
+
+### Deployment Stack
+- Frontend hosting: Netlify
+- Backend hosting: Render
+- Database hosting: MongoDB Atlas
+
 ---
 
 ## A. Problem Statement
@@ -113,7 +123,7 @@ cd frontend
 npm run dev
 ```
 
-### 7. Application Access URLs
+### 7. Application Access URLs (Local Host)
 - **Frontend App:** `http://localhost:5173`
 - **Backend API:** `http://localhost:5000`
 - **Admin / Librarian Login Page:** `http://localhost:5173/admin-login`
