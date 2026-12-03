@@ -17,7 +17,7 @@ export default function Navbar(){
     <div className="container">
       
       <Link className="navbar-brand fw-bold" to="/">
-        📚 AGC Library
+        📚 LibSyst
       </Link>
 
       

@@ -16,44 +16,7 @@ export default function Home() {
   });
   const [loading, setLoading] = useState(true);
 
-  // const fetchData = async () => {
-  //   try {
 
-  //     setLoading(true);
-  //     const categoriesResponse = await axios.get(Server_URL + 'books');
-  //     if (categoriesResponse.data.error) {
-  //       alert(categoriesResponse.data.message);
-  //     } else {
-  //       console.log("category")
-  //       console.log(categoriesResponse.data.books)
-  //       const {books} = categoriesResponse.data;
-
-  //       const categoryCountMap = {};
-  //     books.forEach((book) => {
-  //       const cat = book.category;
-  //       categoryCountMap[cat] = (categoryCountMap[cat] || 0) + 1;
-  //     });
-
-  //     setCategoryCount(categoryCountMap);
-
-  //       setCategories(books);
-  //     }
-
-      
-  //     const arrivalsResponse = await axios.get(Server_URL + 'books/new');
-  //     console.log(arrivalsResponse);
-  //     if (!arrivalsResponse.data.error) {
-  //       setNewArrivals(arrivalsResponse.data.books);
-  //       setStats(arrivalsResponse.data);
-  //     }
-
-  //   } catch (error) {
-  //     console.error("Error fetching data:", error);
-  //   }
-  //    finally {
-  //     setLoading(false);
-  //   }
-  // };
 
 
  const fetchData = React.useCallback(async () => {
